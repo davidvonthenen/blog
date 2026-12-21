@@ -1,17 +1,23 @@
 ---
+ID: 482
 post_title: 'Record Profits and Pink Slips: Who Funds the AI Safety Net?'
+post_name: >
+  record-profits-and-pink-slips-who-funds-the-ai-safety-net
+author: David vonThenen
+post_date: 2026-12-21 07:20:16
 layout: post
+link: >
+  https://davidvonthenen.com/2026/12/21/record-profits-and-pink-slips-who-funds-the-ai-safety-net/
 published: true
-author: david
 tags:
-    - AI
-    - Artificial Intelligence
-    - Machine Learning
-    - Personal
+  - AI
+  - Artificial Intelligence
+  - Machine Learning
+  - Personal
 categories:
-    - AI/ML
-    - Career
-    - Personal
+  - AI/ML
+  - Career
+  - Personal
 ---
 As we close out the year and start thinking about what's coming in 2027, one aspect of life that tends to change immediately is the laws passed during the previous year's election cycle. I live in California, and one intersection with my day job in Artificial Intelligence is [SB 951](https://calmatters.digitaldemocracy.org/bills/b-33226), an update to the Worker Adjustment and Retraining Act, better known as WARN.
 
