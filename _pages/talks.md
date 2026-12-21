@@ -145,7 +145,7 @@ categories: [ ]
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><b style="color:#FF0000">Recording:</b> <a href="https://youtu.be/9zxhjWNcCD8" target="_blank"><b style="color:#FF00FF">Workshop:</b> Sarcastically Speaking: Unlocking Multi-modal Sentiment Analysis With NLP and Facial Expressions</a> - <a href="https://aideveu2025.sched.com/event/25Tvr/technical-workshop-sarcastically-speaking-unlocking-multi-modal-sentiment-analysis-with-nlp-and-facial-expressions-david-vonthenen-digitalocean" target="_blank">AI_dev: Open Source GenAI & ML Summit Europe 2025, August 2025</a></li>
+<li><a href="https://youtu.be/9zxhjWNcCD8" target="_blank"><b style="color:#FF00FF">Workshop:</b> <b style="color:#FF0000">Recording:</b> Sarcastically Speaking: Unlocking Multi-modal Sentiment Analysis With NLP and Facial Expressions</a> - <a href="https://aideveu2025.sched.com/event/25Tvr/technical-workshop-sarcastically-speaking-unlocking-multi-modal-sentiment-analysis-with-nlp-and-facial-expressions-david-vonthenen-digitalocean" target="_blank">AI_dev: Open Source GenAI & ML Summit Europe 2025, August 2025</a></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
